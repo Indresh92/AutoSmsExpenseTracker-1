@@ -8,7 +8,7 @@
         android:allowBackup="true"
         android:label="Auto Expense Tracker"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
 
         <receiver
             android:name=".SmsReceiver"
